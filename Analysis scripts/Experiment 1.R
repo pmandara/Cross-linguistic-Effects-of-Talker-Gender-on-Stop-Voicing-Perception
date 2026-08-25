@@ -9,15 +9,15 @@ library(emmeans)
 
 # Load the VAS task dataframes
 
-french_vas <- read.csv('/Users/pasquale.gmandara/Desktop/JASA submission folder/Analysis/Experiment 1 Data/french_vas.csv')
-italian_vas <- read.csv('/Users/pasquale.gmandara/Desktop/JASA submission folder/Analysis/Experiment 1 Data/italian_vas.csv')
-english_vas <- read.csv('/Users/pasquale.gmandara/Desktop/JASA submission folder/Analysis/Experiment 1 Data/english_vas.csv')
+french_vas <- read.csv('/Cross-linguistic-Effects-of-Talker-Gender-on-the-Stop-Voicing-Perception/Dataframes/Experiment 1/french_vas.csv')
+italian_vas <- read.csv('/Cross-linguistic-Effects-of-Talker-Gender-on-the-Stop-Voicing-Perception/Dataframes/Experiment 1/italian_vas.csv')
+english_vas <- read.csv('/Cross-linguistic-Effects-of-Talker-Gender-on-the-Stop-Voicing-Perception/Dataframes/Experiment 1/english_vas.csv')
 
 # Load the Gender Prototypicality Task dataframes
 
-french_gender <- read.csv('/Users/pasquale.gmandara/Desktop/JASA submission folder/Analysis/Experiment 1 Data/french_gender.csv')
-italian_gender <- read.csv('/Users/pasquale.gmandara/Desktop/JASA submission folder/Analysis/Experiment 1 Data/italian_gender.csv')
-english_gender <- read.csv('/Users/pasquale.gmandara/Desktop/JASA submission folder/Analysis/Experiment 1 Data/english_gender.csv')
+french_gender <- read.csv('/Cross-linguistic-Effects-of-Talker-Gender-on-the-Stop-Voicing-Perception/Dataframes/Experiment 1/french_gender.csv')
+italian_gender <- read.csv('/Cross-linguistic-Effects-of-Talker-Gender-on-the-Stop-Voicing-Perception/Dataframes/Experiment 1/italian_gender.csv')
+english_gender <- read.csv('/Cross-linguistic-Effects-of-Talker-Gender-on-the-Stop-Voicing-Perception/Dataframes/Experiment 1/english_gender.csv')
 
 # Plot the by-subject French VAS response data
 
