@@ -13,7 +13,7 @@ library(emmeans)
 library(posterior)
 library(bayestestR)
 
-project_dir <- '/Users/pasquale.gmandara/Documents/GitHub/Cross-linguistic-Effects-of-Talker-Gender-on-the-Stop-Voicing-Perception/Bayesian'
+project_dir <- '/Documents/GitHub/Cross-linguistic-Effects-of-Talker-Gender-on-the-Stop-Voicing-Perception/Bayesian'
 setwd(project_dir)
 
 # The data files still live in the old "Experiment 3" folder

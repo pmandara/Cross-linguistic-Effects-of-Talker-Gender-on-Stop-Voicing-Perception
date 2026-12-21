@@ -11,7 +11,7 @@ library(emmeans)
 library(posterior)
 library(bayestestR)
 
-project_dir <- '/Users/pasquale.gmandara/Documents/GitHub/Cross-linguistic-Effects-of-Talker-Gender-on-the-Stop-Voicing-Perception/Bayesian'
+project_dir <- '/Documents/GitHub/Cross-linguistic-Effects-of-Talker-Gender-on-the-Stop-Voicing-Perception/Bayesian'
 setwd(project_dir)   # the saved model files are here
 data_dir <- file.path(project_dir, 'Dataframes', 'Experiment 1')
 
@@ -130,7 +130,7 @@ library(emmeans)
 library(posterior)
 library(bayestestR)
 
-project_dir <- '/Users/pasquale.gmandara/Documents/GitHub/Cross-linguistic-Effects-of-Talker-Gender-on-the-Stop-Voicing-Perception/Bayesian'
+project_dir <- '/Documents/GitHub/Cross-linguistic-Effects-of-Talker-Gender-on-the-Stop-Voicing-Perception/Bayesian'
 setwd(project_dir)   # the saved model files are here
 data_dir <- file.path(project_dir, 'Dataframes', 'Experiment 1')
 
